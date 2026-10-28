@@ -37,6 +37,7 @@ class Config:
         eta = phy_dict['eta']
         fD = phy_dict['fD']
         R0 = phy_dict['R0']
+        
         min_dx = torch.min(self.dx)  
         min_dy = torch.min(self.dy)  
         min_dz = torch.min(self.dz)
@@ -44,7 +45,7 @@ class Config:
         Q = max(self.Qa, self.Qb)
 
         beta = 3/4 * (1+eta) + 6*fD + R0*Q + eta/2
-        dt = self.cfl * 0.8 / (6*D/dd_min**2 + beta)
+        dt = self.cfl / (6*D/dd_min**2 + beta)
         print(f"dt_new = {dt:.6e}")
         
         return dt.clone().detach().to(device=self.device, dtype=self.dtype)
