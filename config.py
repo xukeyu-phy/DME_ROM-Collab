@@ -33,6 +33,10 @@ class Config:
         self.initial_value = 0.125              # Initial value for uniform condition
     
     def _get_time_step(self, phy_dict):
+        D = phy_dict['D']
+        eta = phy_dict['eta']
+        fD = phy_dict['fD']
+        R0 = phy_dict['R0']
         min_dx = torch.min(self.dx)  
         min_dy = torch.min(self.dy)  
         min_dz = torch.min(self.dz)
