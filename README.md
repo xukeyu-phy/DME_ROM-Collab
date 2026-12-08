@@ -73,10 +73,10 @@ Modify `config.py` to adjust parameters.
 ## Permission
 ***Important Notice***
 
-This project is provided under MIT License with additional restrictions:
-- Commercial use prohibited
-- Redistribution and modification not permitted without explicit permission
-- For academic research use only
-- Contact author for collaboration: xukeyu@csrc.ac.cn
+This project is released under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+For scientific questions, bug reports, or research collaborations,
+please contact: xukeyu@csrc.ac.cn
 
 
