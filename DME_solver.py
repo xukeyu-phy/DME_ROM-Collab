@@ -217,6 +217,6 @@ class DMESolver:
         k1 = self.rhs(rho_n)
         rho_1 = rho_n + 1.0 * dt * k1
         
-        return rho_new, k1
+        return rho_1, k1
 
  
